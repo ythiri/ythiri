@@ -1,6 +1,6 @@
 # Hello
 
-I am an aspiring Data Analyst with a background in Business Administration.
+I am an aspiring Analytics Professional with a background in Business Administration.
 I enjoy using data to solve business problems and creating visualizations that transform data into actionable insights.
 I am currently building projects with SQL and Tableau while developing my Python skills and expanding my analytical toolkit.
 
@@ -29,20 +29,14 @@ I am currently building projects with SQL and Tableau while developing my Python
 ## Featured Projects
 
 ### Kickstarter Analysis
-
 Cleaned and analyzed Kickstarter campaign data using SQL and Tableau to evaluate project performance, category trends, and key success metrics.
-
 **Technologies:** SQL, Tableau
-
 [View Repository](https://github.com/ythiri/Kickstarter-Analysis)
 
 
 ### Zara Sales Analysis
-
 Built Tableau dashboards to analyze Zara product performance across sales, revenue, pricing, promotions, and purchasing trends.
-
 **Technologies:** Tableau
-
 [View Repository](https://github.com/ythiri/Zara-Sales-Analysis)
 
 ## Contact
