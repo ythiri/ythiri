@@ -30,13 +30,17 @@ I am currently building projects with SQL and Tableau while developing my Python
 
 ### Kickstarter Analysis
 Cleaned and analyzed Kickstarter campaign data using SQL and Tableau to evaluate project performance, category trends, and key success metrics.
+
 **Technologies:** SQL, Tableau
+
 [View Repository](https://github.com/ythiri/Kickstarter-Analysis)
 
 
 ### Zara Sales Analysis
 Built Tableau dashboards to analyze Zara product performance across sales, revenue, pricing, promotions, and purchasing trends.
+
 **Technologies:** Tableau
+
 [View Repository](https://github.com/ythiri/Zara-Sales-Analysis)
 
 ## Contact
