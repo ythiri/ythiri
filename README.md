@@ -1,4 +1,4 @@
-# Hello, I am Yoon
+# Hello
 
 I am an aspiring Data Analyst with a background in Business Administration.
 I enjoy using data to solve business problems and creating visualizations that transform data into actionable insights.
@@ -36,7 +36,6 @@ Cleaned and analyzed Kickstarter campaign data using SQL and Tableau to evaluate
 
 [View Repository](https://github.com/ythiri/Kickstarter-Analysis)
 
----
 
 ### Zara Sales Analysis
 
@@ -46,6 +45,6 @@ Built Tableau dashboards to analyze Zara product performance across sales, reven
 
 [View Repository](https://github.com/ythiri/Zara-Sales-Analysis)
 
-## Connect With Me
+## Contact
 
-- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/ythiri)
+Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/ythiri).
